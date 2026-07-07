@@ -13,10 +13,20 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Deploy to Railway
 
-1. Push this repo to GitHub (`jefflouella/atlseo`).
-2. In [Railway](https://railway.com), create a new project and connect the GitHub repo.
-3. Railway detects Node.js and runs `npm start` (serves static files via `serve`).
-4. After deploy, open the generated `*.up.railway.app` URL to verify.
+**Live site:** [https://atlseo-production.up.railway.app](https://atlseo-production.up.railway.app)
+
+**Railway project:** [railway.com/project/4035f81c-e885-435b-8997-1d5893113c0f](https://railway.com/project/4035f81c-e885-435b-8997-1d5893113c0f)
+
+**GitHub repo:** [github.com/jefflouella/atlseo](https://github.com/jefflouella/atlseo)
+
+The site is deployed via Railway CLI. To redeploy after changes:
+
+```bash
+git push origin main
+railway up -d
+```
+
+Or connect the GitHub repo in the Railway dashboard (Project > Service > Settings > Source) for automatic deploys on push.
 
 ### Custom domain
 
